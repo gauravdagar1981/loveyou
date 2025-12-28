@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Nikku 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hearts"></div>
+
+<!-- PASSWORD -->
+<section id="intro" class="card">
+  <h1>For Nikku 💕</h1>
+  <p>Enter the secret word</p>
+  <input type="password" id="pass" placeholder="💖">
+  <button onclick="checkPass()">Unlock 💌</button>
+</section>
+
+<!-- ENVELOPE -->
+<section id="envelope" class="card hidden">
+  <h2>A Love Letter 💌</h2>
+  <div class="envelope" onclick="openLetter()">📩</div>
+  <p>Tap to open</p>
+</section>
+
+<!-- LOVE LETTER -->
+<section id="letter" class="card hidden">
+  <h2>My Sweetest Love 💗</h2>
+  <p class="letter-text" id="typedText"></p>
+  <button id="startMusicBtn" onclick="openMusic1()">Continue ✨</button>
+</section>
+
+<!-- MUSIC 1 -->
+<section id="music1" class="card hidden">
+  <h2>Song 1 🎵</h2>
+ <img src="./images/cover1.png" class="cover" alt="Song 1">
+ <audio id="song1" preload="auto">
+  <source src="./music/love.mp3" type="audio/mpeg">
+ </audio>
+  <div class="controls">
+    <button onclick="playMusic('song1')">▶ Play</button>
+    <button onclick="pauseMusic('song1')">⏸ Pause</button>
+  </div>
+  <button onclick="openMusic2()">Next Song 💖</button>
+</section>
+
+<!-- MUSIC 2 -->
+<section id="music2" class="card hidden">
+  <h2>Song 2 🎵</h2>
+  <img src="./images/cover2.png" class="cover" alt="Song 2">
+  <audio id="song2" preload="auto">
+  <source src="./music/love2.mp3" type="audio/mpeg">
+  </audio>
+  <div class="controls">
+    <button onclick="playMusic('song2')">▶ Play</button>
+    <button onclick="pauseMusic('song2')">⏸ Pause</button>
+  </div>
+  <button onclick="openMusic3()">Next Song 💖</button>
+</section>
+
+<!-- MUSIC 3 -->
+<section id="music3" class="card hidden">
+  <h2>Song 3 🎵</h2>
+ <img src="./images/cover3.png" class="cover" alt="Song 3">
+ <audio id="song3" preload="auto">
+  <source src="./music/love3.mp3" type="audio/mpeg">
+ </audio>
+  <div class="controls">
+    <button onclick="playMusic('song3')">▶ Play</button>
+    <button onclick="pauseMusic('song3')">⏸ Pause</button>
+  </div>
+  <button onclick="openCards()">Next 💖</button>
+</section>
+
+<!-- FLIP CARDS -->
+<section id="cards" class="card hidden">
+  <h2>Tap Each Card 💝</h2>
+
+  <div class="card-container">
+
+    <div class="flip-card" onclick="flip(this)">
+      <div class="flip-inner">
+        <div class="flip-front">
+         <img src="./images/card1.gif" alt="Card 1">
+        </div>
+        <div class="flip-back">
+          You're my favorite kind of memory — the one that makes me smile without even realizing it.
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" onclick="flip(this)">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <img src="./images/card2.gif" alt="Card 2">
+        </div>
+        <div class="flip-back">
+          You don’t even have to try — you just make everything around you feel lighter, warmer, better.
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" onclick="flip(this)">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <img src="./images/card3.jpg" alt="Card 3">
+        </div>
+        <div class="flip-back">
+          The little things you do — your expressions, your laugh, the way you talk — they’ve all become my favorite details.
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FINAL LETTER -->
+<section id="final-letter" class="card hidden">
+  <h2>Final Love Letter 💌</h2>
+  <p class="letter-text">
+    <strong>My sweetest Nikku,</strong><br><br>
+    You're the calm I reach for and the laugh that brightens my day.<br><br>
+    I hope this tiny world made you smile — and whispered how much you mean to me.<br><br>
+    I'll keep making memories, big and small, always with you.<br><br>
+    Forever yours, in every little universe 💖
+  </p>
+  <button onclick="sealLetter()">Seal this Letter 💝</button>
+</section>
+
+<!-- SEALED -->
+<section id="sealed" class="card hidden">
+  <h2>💗 Letter Sealed with Love 💗</h2>
+  <p class="letter-text">
+  <strong>My sweetest Nikku 💕</strong><br><br>
+
+  From the moment you came into my life, everything started feeling warmer, softer, and more beautiful 🌸  
+  You are my calm in chaos, my smile on hard days, and my favorite thought at the end of every night 🌙💖<br><br>
+
+  Every little thing about you — your voice, your laugh, the way you care — has quietly become my home 🏡✨  
+  Loving you feels effortless, like my heart already knew it belonged with yours 💞<br><br>
+
+  This little world I made is just a tiny reflection of what I feel inside — endless affection, pure admiration, and a love that keeps growing every day 🌹💗  
+  Even when words fall short, my heart keeps whispering your name… always 🫶💓<br><br>
+
+  No matter where life takes us, know this — you are deeply loved, endlessly cherished, and forever special to me 💋🤍  
+  I’ll choose you in every universe, in every lifetime, again and again 🌎✨<br><br>
+
+  <em>Forever yours, with all my heart and all my love 💖💌</em>
+</p>
+  <button onclick="restart()">Experience Again 🔁</button>
+  <button onclick="sendKissHug()">Send a Virtual Kiss & Hug 💋🤗</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
